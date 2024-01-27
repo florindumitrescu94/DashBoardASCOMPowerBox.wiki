@@ -60,7 +60,7 @@ This version has the added benefit of having fuses on the input and each output,
 **ATTENTION! The driver and arduino code is compatible with both versions of the board, but you will need to chose the board version and if you are using the temperature probes in the ASCOM chooser driver setup. More on this later.**
 
 ## Schematic 
-![image](https://github.com/florindumitrescu94/DashBoardASCOMPowerBox/assets/16653100/81263b03-baff-4ead-9898-abdb9f14951f)
+![image](https://github.com/florindumitrescu94/DashBoardASCOMPowerBox/assets/16653100/7303dd28-4a96-4aac-bc28-874189ec4c53)
 
 
 
