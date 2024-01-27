@@ -18,7 +18,7 @@ This project has been started because of my need to automate the switching of th
 
 To do this, I chose to use a relay to control 4 12V DC outputs and two N-MOSFET transistors to control two separate channels of 12V PWM output for my dew heaters. In the next version of the board, I will swap the relay for two P-MOSFET transistors in parralel, for higher efficiency and longevity of the components. 
 
-### Environmental conditions monitoring
+## Environmental conditions monitoring
 
 I wanted to integrate a way to read the outside temperature and relative humidity conditions, as well as calculate the dew point, in order to better control my cooled camera and dew heaters. 
 
@@ -26,7 +26,7 @@ For this, I chose to use the DHT22 sensor module. The temperature and relative h
 
 The DHT22 sensor is a temperature and humidity sensor that can measure temperatures between -40C and 80C in 0.1 degrees increments, as well as relative humidity between 0% and 99.9%, in 0.1 increments. The error for the temperature measurement is +/- 0.5C and the relatitive humidity error is +/-2%. This range, resolution and accuracy is more than adequate and, coupled with the realive low price of this unit, it will make an excelent choice for environmental conditions measurement. 
 
-### Power measurements
+## Power measurements
 
 Since most of us are working off batteries, I wanted to integrate a way to monitor the power usage and condition. I wanted to be able to measure and display the voltage, current and power usage, as well as log the total power used since the device was connected to NINA. 
 
