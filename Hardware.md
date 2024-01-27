@@ -31,7 +31,7 @@ This is the first version of the power box I've designed and build and it has it
 
 # Version 2 - WORK IN PROGRESS, DO NOT USE THIS BOARD OR SOFTWARE YET!
 
-This version has the added benefit of having fuses on the input and each output, a P-MOSFET reverse voltage protection, and one to replace the relay, for further miniaturization and prolonged lifespan, the option to add two 10k NTC contact thermistors for dew-heater automation and better input and output filtration, with 1mH inductors and 100nF capacitors.
+This version has the added benefit of having fuses on the input and each output, a P-MOSFET reverse voltage protection, and one to replace the relay, for further miniaturization and prolonged lifespan, the option to add two DS18B20 temperature sensors for dew-heater automation and better input and output filtration, with 1mH inductors and 100nF capacitors.
 
 ## Bill Of Materials
 
@@ -47,18 +47,20 @@ This version has the added benefit of having fuses on the input and each output,
 1 x 470uF TH capacitor<br>
 6 x 100nF SMD capacitor<br>
 1 x 1n SMD capacitor<br>
-7 x 10k ohms SMD resistors<br>
+5 x 10k ohms SMD resistors<br>
+2 x 4.7k ohms SMD resistors <br>
 1 x 100k ohms SMD resistor<br>
 2 x 100 ohms SMD resistors<br>
 1 x 3.3k ohms SMD resistor<br>
-2 x 10k NTC thermistors (optional)
+2 x DS18B20 temperature sensors (optional)
 2 x 3.5mm female mono audio jacks (board mounted or panel mounted) (optional, for the NTC thermistors)
 2 x 3.5mm male mono audio jacks (optional, for the NTC thermistors)
 1 x 3mm TH Red LED<br>
 
-**ATTENTION! The driver and arduino code is compatible with both versions of the board, but you will need to chose the board version and if you are using the NTCs in the ASCOM chooser driver setup. More on this later.**
+**ATTENTION! The driver and arduino code is compatible with both versions of the board, but you will need to chose the board version and if you are using the temperature probes in the ASCOM chooser driver setup. More on this later.**
 
 ## Schematic 
-![image](https://github.com/florindumitrescu94/DashBoardASCOMPowerBox/assets/16653100/685ba70a-4d17-411f-a85b-d4e92fda1fe6)
+![image](https://github.com/florindumitrescu94/DashBoardASCOMPowerBox/assets/16653100/81263b03-baff-4ead-9898-abdb9f14951f)
+
 
 
