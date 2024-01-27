@@ -1,5 +1,6 @@
 # Welcome to the DashBoardASCOMPowerBox wiki!
-The DIY ASCOM connected power box With environmental sensors, power monitoring and power supply switching and automation
+The DIY ASCOM connected power box With environmental sensors, power monitoring and power supply switching and automation.
+
 Built with an Arduino Nano board
 
 
