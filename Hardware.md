@@ -31,21 +31,22 @@ This is the first version of the power box I've designed and build and it has it
 
 # Version 2 - WORK IN PROGRESS, DO NOT USE THIS BOARD OR SOFTWARE YET!
 
-This version has the added benefit of having fuses on the input and each output, a P-MOSFET reverse voltage protection, and one to replace the relay, for further miniaturization and prolonged lifespan, the option to add two 10K Thermistors for dew-heater automation and better input and output filtration, with 1mH inductors and 100nF capacitors.
+This version has the added benefit of having fuses on the input and each output, a P-MOSFET reverse voltage protection, and one to replace the relay, for further miniaturization and prolonged lifespan, the option to add two 10K Thermistors for dew-heater automation and input and output power filtration with 100nF capacitors.
 
 ## Bill Of Materials
 
 1 x Arduino Nano board<br>
 2 x IRRL2905 SMD N-MOSFET Transistors<br>
 2 x IRFR5305 SMD P-MOSFET Transistor <br>
+6 x 2.5A PPTC fuses <br>
+1 x 15A PPTC fuse <br>
 1 x DHT22 temperature sensor module<br>
 1 x ACS712 current sensor module with the range of your choice (we will expand on this below)<br>
 1 x S8050(J3Y) SMD NPN transistor<br>
 5 x 5.5x2.1 DC Jacks (board mounted or panel mounted)<br>
 2 x RCA/Phono plugs (board mounted or panel mounted)<br>
-5 x 1mH TH inductors<br>
 1 x 470uF TH capacitor<br>
-6 x 100nF SMD capacitor<br>
+6 x 100nF SMD capacitors <br>
 1 x 1n SMD capacitor<br>
 7 x 10k ohms SMD resistors<br>
 1 x 100k ohms SMD resistor<br>
@@ -59,7 +60,7 @@ This version has the added benefit of having fuses on the input and each output,
 **ATTENTION! The driver and arduino code is compatible with both versions of the board, but you will need to chose the board version and if you are using the temperature probes in the ASCOM chooser driver setup. More on this later.**
 
 ## Schematic 
-![image](https://github.com/florindumitrescu94/DashBoardASCOMPowerBox/assets/16653100/dcbe5c01-5637-4bdb-92b1-2a26a93fcf72)
+![image](https://github.com/florindumitrescu94/DashBoardASCOMPowerBox/assets/16653100/ff031ebe-0ae0-4400-816e-83f4b4143aad)
 
 
 
